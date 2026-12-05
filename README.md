@@ -1,5 +1,5 @@
 # Technical Parole Violations and Returns to Prison in New York State
-*Tai Chou-Kudu · December 2026 · [LinkedIn](https://www.linkedin.com/in/taiChou)
+Tai Chou-Kudu · December 2026 · [LinkedIn](https://www.linkedin.com/in/taiChou)
 
 I'm interested in the work that [Recidiviz](https://www.recidiviz.org) does with state corrections agencies, where they use the agencies' own data to help criminal justice leaders make decisions that reduce incarceration and improve outcomes. For this project, I will use public data from New York to look at one driver of incarceration: returns to prison for parole violations. I have worked with criminal justice data before, as a Bluebonnet Data fellow with La Defensa, where I built an arrest map and crime trend tools for a decriminalization campaign in Los Angeles County.
 
